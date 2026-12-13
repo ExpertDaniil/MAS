@@ -1,0 +1,13 @@
+# Локальное окружение и настройки
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+
+# Файлы, создаваемые при запуске ЛР 4
+LR4_results/
